@@ -1,0 +1,45 @@
+{
+  "users": [
+    {
+      "name": "Akash",
+      "email": "akash@gmail.com",
+      "mobile": "8967459039",
+      "department": "ECE",
+      "course": "Java",
+      "id": "4NMi8ChFHZ0"
+    },
+    {
+      "name": "Sumith",
+      "email": "sumith@gmail.com",
+      "mobile": "9780568485",
+      "department": "AIML",
+      "course": "JFS",
+      "id": "6eBgoe1nGb0"
+    },
+    {
+      "name": "Riya",
+      "email": "riya@gmail.com",
+      "mobile": "7689504858",
+      "department": "MECH",
+      "course": "PFS",
+      "id": "lSC-WtK_lqY"
+    },
+    {
+      "name": "Savi",
+      "email": "savi@gmail.com",
+      "mobile": "8675904838",
+      "department": "CSE",
+      "course": "MERN",
+      "id": "k_YRV7hIwiI"
+    },
+    {
+      "name": "Skanda",
+      "email": "skanda@gmail.com",
+      "mobile": "7689045678",
+      "department": "CSE",
+      "course": "JFS",
+      "id": "RH_ZzSAQZyk"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
